@@ -1,0 +1,24 @@
+services:
+  huebid:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: huebid:latest
+    container_name: huebid-app
+    restart: unless-stopped
+    init: true
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - huebid-ekyc:/var/lib/huebid/ekyc
+      - huebid-products:/var/lib/huebid/products
+    tmpfs:
+      - /tmp
+
+volumes:
+  huebid-ekyc:
+  huebid-products:

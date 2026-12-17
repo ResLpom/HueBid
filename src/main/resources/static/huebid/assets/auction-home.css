@@ -1,0 +1,50 @@
+.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:0;align-items:stretch;min-height:348px;margin:27px 0 0;padding:0;border:1px solid var(--border);border-radius:17px;overflow:hidden;background:#0d2534;position:relative}
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:38px 42px 34px 46px;position:relative;z-index:2}
+.hero h1{font:400 clamp(40px,3.5vw,50px)/1.16 var(--font-heading);letter-spacing:-.025em;color:var(--text);margin:14px 0 17px}
+.hero p{font-size:15px;color:var(--muted);line-height:1.7;max-width:470px;margin:0 0 24px}
+.hero-media{position:relative;min-height:100%;overflow:hidden}
+.hero-media img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d2534,transparent 23%)}
+.hero-media>span{position:absolute;right:20px;bottom:17px;z-index:2;font-size:11px;background:#102330e8;color:var(--text);padding:7px 10px;border:1px solid var(--border);border-radius:7px}
+.auction-home{padding:23px 0 50px;scroll-margin-top:100px}
+.auction-home-intro{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:0 0 19px}
+.auction-home-intro h2{font:700 27px/1.27 var(--font-heading);letter-spacing:-.018em;margin:0 0 6px;color:var(--text)}
+.auction-home-intro p{margin:0;color:var(--muted);font-size:14px}
+.auction-home-intro .text-link{color:var(--gold);font-weight:700;font-size:13px;text-decoration:none}
+.auction-home-tabs{display:flex;gap:23px;overflow:auto;border-bottom:1px solid var(--border);margin-bottom:15px;scrollbar-width:thin}
+.auction-home-tab{background:transparent;border:0;color:var(--muted);border-bottom:3px solid transparent;white-space:nowrap;padding:12px 4px;font-size:14px;font-weight:700;cursor:pointer}
+.auction-home-tab.active{color:var(--text);border-color:var(--gold)}
+.auction-home-counter{font-size:11px;background:#1b463d;color:var(--good);border-radius:5px;padding:3px 6px;margin-left:5px}
+.auction-home-filters{padding:0;margin:0 0 15px}
+.market-filter-row{display:grid;grid-template-columns:minmax(220px,1fr) auto auto auto auto;gap:10px;align-items:center}
+.market-filter-row input,.market-filter-row select,.auction-home-filter-grid input{height:44px;width:100%;min-width:0;background:var(--control);border:1px solid var(--border);color:var(--text);padding:10px 13px;border-radius:9px;font:400 14px var(--font-body)}
+.market-filter-row select{max-width:195px}
+.auction-home-filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border:1px solid var(--border);padding:16px;background:var(--panel);border-radius:11px;margin-top:12px;align-items:end}
+.auction-home-filter-grid label{display:grid;gap:6px;font-size:13px;font-weight:700}
+.auction-home-list-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 12px}
+.auction-home-total{color:var(--muted);font-size:13px}
+.auction-home-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;align-items:stretch}
+.auction-home-card{min-width:0;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:13px;overflow:hidden;background:var(--panel);transition:border-color .2s,transform .2s}
+.auction-home-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.auction-home-photo{position:relative;display:grid;place-items:center;overflow:hidden;aspect-ratio:1.36;background:#182b37}
+.auction-home-photo img{height:100%;width:100%;object-fit:cover;display:block}
+.auction-home-placeholder{font:50px var(--font-heading);color:var(--gold)}
+.auction-home-badge{position:absolute;top:12px;left:12px;border-radius:6px;background:#30404a;color:#dce5e7;padding:6px 9px;font-size:12px;font-weight:700}
+.auction-home-badge.live{background:#1b463deb;color:var(--good)}.auction-home-badge.upcoming{background:#483d28ee;color:var(--gold2)}.auction-home-badge.paused{background:#493c29;color:var(--gold2)}
+.auction-home-card-body{display:flex;flex-direction:column;gap:9px;padding:14px;flex:1}
+.auction-home-category{color:var(--muted);font-size:12px}
+.auction-home-card h4{font:700 16px/1.45 var(--font-body);margin:0;color:var(--text)}
+.auction-home-card h4 a:hover{color:var(--gold)}
+.auction-home-stats{display:grid;gap:8px}
+.auction-home-price span{display:block;font-size:12px;color:var(--muted)}
+.auction-home-price strong{font:700 23px/1.4 var(--font-body);color:var(--gold);font-variant-numeric:tabular-nums;letter-spacing:-.025em;overflow-wrap:anywhere}
+.auction-home-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.auction-home-stat{min-width:0}.auction-home-stat span{display:block;font-size:11px;color:var(--muted)}.auction-home-stat strong{font-size:12px;overflow-wrap:anywhere}
+.auction-home-end{border-top:1px solid var(--border);padding-top:10px;color:var(--muted);font-size:12px;line-height:1.6}
+.auction-home-end strong{color:var(--text);font-weight:400}
+.auction-home-card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.auction-home-card-actions .btn{flex:1;min-width:105px;text-align:center;white-space:normal;line-height:1.25}
+.auction-home-empty,.auction-home-grid>.loading{grid-column:1/-1}.auction-home-empty .empty{margin:0}
+@media(max-width:1080px){.auction-home-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-copy{padding:30px}.market-filter-row{grid-template-columns:minmax(170px,1fr) auto auto auto auto}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;min-height:0;margin-top:15px}.hero-copy{padding:25px 20px}.hero h1{font-size:34px}.hero p{font-size:14px}.hero-media{min-height:205px}.hero-media:after{background:linear-gradient(180deg,#0d2534,transparent 20%)}.auction-home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.auction-home-intro{align-items:flex-start}.auction-home-intro h2{font-size:23px}.market-filter-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.market-search{grid-column:1/-1}.market-filter-row select{max-width:none}.auction-home-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.auction-home-tabs{gap:14px}.auction-home-tab{font-size:13px}.auction-home-card-body{padding:11px;gap:7px}.auction-home-card h4{font-size:14px}.auction-home-price strong{font-size:18px}.auction-home-card-actions .btn{min-width:100%;font-size:12px}.auction-home-meta{grid-template-columns:1fr}.auction-home-badge{font-size:10px;top:8px;left:8px}}
+@media(max-width:375px){.hero h1{font-size:30px}.hero-copy .btn{font-size:12px;padding-inline:11px}.auction-home-intro h2{font-size:21px}.auction-home-intro .text-link{font-size:11px}}

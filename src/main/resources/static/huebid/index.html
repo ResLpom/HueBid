@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09151e">
+  <title>HueBid — Sàn đấu giá di sản</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <link rel="stylesheet" href="./assets/commerce.css">
+  <link rel="stylesheet" href="./assets/auction-home.css">
+  <link rel="preload" href="./assets/fonts/manrope-regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="./assets/fonts/playfair-regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./assets/theme.css">
+  <script type="module" src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Đến nội dung chính</a>
+  <header class="topbar">
+    <div class="topwrap">
+      <a href="#/" class="brand" aria-label="Trang chủ HueBid"><span class="brand-icon">H</span><span><strong>HueBid</strong><small>ĐẤU GIÁ DI SẢN</small></span></a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a data-nav="/" href="#/">Trang chủ</a>
+        <a data-nav="/auctions" href="#/auctions">Đấu giá</a>
+        <a data-nav="/seller" href="#/seller">Đăng bán</a>
+        <a data-nav="/wallet" href="#/wallet">Ví &amp; cọc</a>
+        <a data-nav="/orders" href="#/orders">Đơn hàng</a>
+      </nav>
+      <div class="top-actions">
+        <a id="guest-login" class="btn btn-outline guest-login" href="#/login">Đăng nhập</a>
+        <a class="header-search" data-nav="/search" href="#/search" aria-label="Tìm kiếm tài sản"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><span>Tìm tài sản...</span></a>
+
+        <div id="hb-notification-anchor" class="hb-notification-anchor" hidden>
+          <button id="hb-notification-trigger" type="button" class="hb-notification-trigger" aria-haspopup="dialog" aria-expanded="false" aria-label="Mở thông báo">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg>
+            <span id="hb-notification-count" class="hb-notification-count" hidden>0</span>
+          </button>
+          <div id="hb-notification-panel" class="hb-notification-panel" role="dialog" aria-label="Thông báo HueBid" hidden>
+            <div class="hb-notification-head"><strong>Thông báo</strong><button id="hb-notification-all-read" type="button" class="hb-notification-text-button">Đọc tất cả</button></div>
+            <div id="hb-notification-content" class="hb-notification-content" aria-live="polite"></div>
+            <a href="#/notifications" id="hb-notification-view-all" class="hb-notification-footer">Xem tất cả thông báo</a>
+          </div>
+        </div>
+        <details class="account-menu">
+          <summary aria-label="Menu tài khoản"><span class="account-avatar" id="account-avatar">HB</span><span class="account-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="account-popover">
+            <span id="account-label" class="account-label">Chưa đăng nhập</span>
+            <a data-nav="/account" href="#/account">Tài khoản của tôi</a>
+            <a data-nav="/ekyc" href="#/ekyc">Xác minh danh tính</a>
+            <a data-nav="/seller/reviews" href="#/seller/reviews">Yêu cầu kiểm duyệt</a>
+            <a data-nav="/notifications" href="#/notifications">Thông báo</a>
+            <a data-nav="/admin" href="#/admin" data-admin-only hidden>Quản trị</a>
+            <button id="auth-button" class="btn btn-outline" type="button">Đăng nhập</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+  <div id="page-layout" class="page-layout">
+    <aside id="section-nav" class="section-nav" aria-label="Điều hướng phân hệ" hidden></aside>
+    <main id="app" class="container" tabindex="-1" aria-live="polite"></main>
+  </div>
+  <nav class="mobile-nav" aria-label="Điều hướng di động">
+    <a data-nav="/" href="#/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></svg>Trang chủ</a>
+    <a data-nav="/auctions" href="#/auctions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m13 5 6 6-4 4-6-6zm-3 7-7 7m11-3 4 4M12 21h10"/></svg>Đấu giá</a>
+    <a data-nav="/seller" href="#/seller"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg>Đăng bán</a>
+    <a data-nav="/wallet" href="#/wallet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M15 10h6v4h-6a2 2 0 0 1 0-4"/></svg>Ví &amp; cọc</a>
+    <a data-nav="/orders" href="#/orders"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6m-6 4h6m-6 4h4"/></svg>Đơn hàng</a>
+  </nav>
+  <footer class="footer container"><div><strong>HueBid</strong> · Chạm vào quá khứ, sở hữu thời gian</div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

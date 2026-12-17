@@ -1,0 +1,9 @@
+# Local development only. The service additionally checks that the active profile is dev.
+# This enables seller-side delivery confirmation for exercising the order workflow locally.
+huebid:
+  orders:
+    demo-delivery-enabled: ${HUEBID_ORDER_DEMO_DELIVERY_ENABLED:true}
+
+    # Local demo only: renew an expired deadline for an unpaid order when its buyer pays.
+    # This does not alter payment balance, deposit, or settlement rules.
+    demo-payment-deadline-renewal-enabled: ${HUEBID_ORDER_DEMO_PAYMENT_DEADLINE_RENEWAL_ENABLED:true}
